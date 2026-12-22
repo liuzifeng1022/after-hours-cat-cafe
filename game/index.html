@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Hours: The Cat Café — an escape room</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="After Hours: The Cat Café, a one-room escape game">
+  <header id="topbar">
+    <div id="title">🐾 After Hours: The Cat Café <span>猫咖打烊后</span></div>
+    <div id="locks-status" aria-label="Lock status">
+      <span class="lock-chip" id="chip-drawer">🔒 Drawer padlock</span>
+      <span class="lock-chip" id="chip-keypad">🔒 Keypad bolt</span>
+      <span class="lock-chip" id="chip-dial">🔒 Paw dial</span>
+    </div>
+    <div id="timer" aria-label="Elapsed time">00:00</div>
+  </header>
+
+  <section id="room-wrap">
+    <div id="room" role="img" aria-label="A cosy cat café at night: counter with a padlocked drawer, menu blackboard, clock stopped at nine, photo wall, cat tree, sofa, and a glass door with a keypad bolt and a paw-print dial. Six cats are asleep around the room."></div>
+    <div id="hotspots"></div>
+    <div id="tooltip" hidden></div>
+    <div id="overlay" hidden></div>
+  </section>
+
+  <footer id="bottombar">
+    <div id="inventory" aria-label="Inventory"></div>
+    <p id="message" role="status" aria-live="polite"></p>
+    <button id="hint-btn" hidden>🐱 Ask a cat <span id="hint-count"></span></button>
+  </footer>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
